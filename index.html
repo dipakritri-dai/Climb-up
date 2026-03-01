@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climb Up | Tour & Travel Agency</title>
+    <meta name="description"
+        content="Climb Up is a modern travel agency dedicated to helping adventurers explore the world in style and comfort. Book your dream vacation today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="nav-brand">
+            <span class="nav-icon">&#9968;</span>
+            <h1>Climb Up</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE NAV OVERLAY -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="Mountain landscape with prayer flags">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <span class="hero-badge">🌍 Award-Winning Travel Agency</span>
+            <h2>Explore Beyond <span class="gradient-text">Limits</span></h2>
+            <p>Adventure starts with Climb Up — Discover breathtaking destinations, curated experiences, and journeys
+                that redefine travel.</p>
+            <div class="hero-cta">
+                <a href="#packages" class="btn btn-primary">
+                    <span>Book Your Journey</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#destinations" class="btn btn-outline">Explore Destinations</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="500">0</span>+
+                    <span class="stat-label">Destinations</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="15000">0</span>+
+                    <span class="stat-label">Happy Travelers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="98">0</span>%
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-header fade-in">
+            <span class="section-tag">Who We Are</span>
+            <h2>About <span class="gradient-text">Climb Up</span></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-card glass fade-in">
+                <div class="about-icon about-icon-img">
+                    <img src="images/our-mission.png" alt="Our Mission">
+                </div>
+                <h3>Our Mission</h3>
+                <p>Climb Up is a modern travel agency dedicated to helping adventurers explore the world in style and
+                    comfort. We create unforgettable journeys beyond the ordinary.</p>
+            </div>
+            <div class="about-card glass fade-in">
+                <div class="about-icon">🌟</div>
+                <h3>Why Choose Us</h3>
+                <p>With 10+ years of experience, expert local guides, and 24/7 support, we ensure every trip is
+                    seamless, safe, and absolutely extraordinary.</p>
+            </div>
+            <div class="about-card glass fade-in">
+                <div class="about-icon">🤝</div>
+                <h3>Our Promise</h3>
+                <p>We promise personalized itineraries, transparent pricing with no hidden fees, and eco-friendly travel
+                    options that respect our beautiful planet.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section id="destinations">
+        <div class="section-header fade-in">
+            <span class="section-tag">Where To Go</span>
+            <h2>Popular <span class="gradient-text">Destinations</span></h2>
+        </div>
+        <div class="card-container">
+            <div class="dest-card fade-in">
+                <div class="dest-img dest-img-photo"
+                    style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <img src="images/mountain-escape.png" alt="Mountain Escape" class="dest-photo">
+                    <div class="dest-badge">Popular</div>
+                </div>
+                <div class="dest-info">
+                    <h3>Mountain Escape</h3>
+                    <p>Experience breathtaking alpine views, pristine trails, and serene mountain lodges.</p>
+                    <div class="dest-meta">
+                        <span>📍 Swiss Alps</span>
+                        <span>⭐ 4.9</span>
+                    </div>
+                    <a href="#packages" class="btn btn-sm">Explore →</a>
+                </div>
+            </div>
+
+            <div class="dest-card fade-in">
+                <div class="dest-img dest-img-photo"
+                    style="background: linear-gradient(135deg, #f5a623 0%, #e74c3c 100%);">
+                    <img src="images/holy-area.png" alt="Holy Area" class="dest-photo">
+                    <div class="dest-badge">Trending</div>
+                </div>
+                <div class="dest-info">
+                    <h3>Holy Area</h3>
+                    <p>Discover sacred temples, vibrant festivals, and spiritual destinations.</p>
+                    <div class="dest-meta">
+                        <span>📍 India</span>
+                        <span>⭐ 4.8</span>
+                    </div>
+                    <a href="#packages" class="btn btn-sm">Explore →</a>
+                </div>
+            </div>
+
+            <div class="dest-card fade-in">
+                <div class="dest-img dest-img-photo"
+                    style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <img src="images/city-adventure.jpg" alt="City Adventures" class="dest-photo">
+                    <div class="dest-badge">New</div>
+                </div>
+                <div class="dest-info">
+                    <h3>City Adventures</h3>
+                    <p>Explore vibrant global cities with their culture, cuisine, and nightlife.</p>
+                    <div class="dest-meta">
+                        <span>📍 Tokyo</span>
+                        <span>⭐ 4.7</span>
+                    </div>
+                    <a href="#packages" class="btn btn-sm">Explore →</a>
+                </div>
+            </div>
+
+            <div class="dest-card fade-in">
+                <div class="dest-img dest-img-photo"
+                    style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <img src="images/tropical-rainforest.jpg" alt="Tropical Rainforest" class="dest-photo">
+                    <div class="dest-badge">Exotic</div>
+                </div>
+                <div class="dest-info">
+                    <h3>Tropical Rainforest</h3>
+                    <p>Discover exotic wildlife, lush greenery, and hidden waterfalls.</p>
+                    <div class="dest-meta">
+                        <span>📍 Costa Rica</span>
+                        <span>⭐ 4.9</span>
+                    </div>
+                    <a href="#packages" class="btn btn-sm">Explore →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section id="packages">
+        <div class="section-header fade-in">
+            <span class="section-tag">Best Deals</span>
+            <h2>Tour <span class="gradient-text">Packages</span></h2>
+        </div>
+        <div class="packages-container">
+            <div class="package-card glass fade-in">
+                <div class="package-tier">Starter</div>
+                <div class="package-price">
+                    <span class="currency">Rs</span>
+                    <span class="amount">10,000</span>
+                    <span class="period">/person</span>
+                </div>
+                <ul class="package-features">
+                    <li>✅ 3 Days / 2 Nights</li>
+                    <li>✅ Hotel Accommodation</li>
+                    <li>✅ Breakfast Included</li>
+                    <li>✅ Guided City Tour</li>
+                    <li>❌ Adventure Activities</li>
+                    <li>❌ Airport Transfers</li>
+                </ul>
+                <button class="btn btn-primary btn-full" onclick="openBooking('Starter')">Choose Starter</button>
+            </div>
+
+            <div class="package-card glass featured fade-in">
+                <div class="package-popular">Most Popular</div>
+                <div class="package-tier">Premium</div>
+                <div class="package-price">
+                    <span class="currency">Rs</span>
+                    <span class="amount">15,000</span>
+                    <span class="period">/person</span>
+                </div>
+                <ul class="package-features">
+                    <li>✅ 7 Days / 6 Nights</li>
+                    <li>✅ Luxury Resort Stay</li>
+                    <li>✅ All Meals Included</li>
+                    <li>✅ Private Guided Tours</li>
+                    <li>✅ Adventure Activities</li>
+                    <li>✅ Airport Transfers</li>
+                </ul>
+                <button class="btn btn-primary btn-full" onclick="openBooking('Premium')">Choose Premium</button>
+            </div>
+
+            <div class="package-card glass fade-in">
+                <div class="package-tier">Ultimate</div>
+                <div class="package-price">
+                    <span class="currency">Rs</span>
+                    <span class="amount">20,000</span>
+                    <span class="period">/person</span>
+                </div>
+                <ul class="package-features">
+                    <li>✅ 14 Days / 13 Nights</li>
+                    <li>✅ 5-Star Hotels</li>
+                    <li>✅ All-Inclusive Dining</li>
+                    <li>✅ VIP Experiences</li>
+                    <li>✅ Helicopter Tours</li>
+                    <li>✅ Personal Concierge</li>
+                </ul>
+                <button class="btn btn-primary btn-full" onclick="openBooking('Ultimate')">Choose Ultimate</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+        <div class="section-header fade-in">
+            <span class="section-tag">Reviews</span>
+            <h2>What Our <span class="gradient-text">Clients Say</span></h2>
+        </div>
+        <div class="testimonial-slider fade-in">
+            <div class="testimonial-track" id="testimonialTrack">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Climb Up made my dream vacation come true! The attention to detail and personalized service was
+                        beyond expectations."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">S
+                        </div>
+                        <div>
+                            <strong>Sarah Johnson</strong>
+                            <span>Mountain Escape Package</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Best travel agency ever! Highly recommended! Every moment of our trip was perfectly planned and
+                        executed."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">M
+                        </div>
+                        <div>
+                            <strong>Mike Chen</strong>
+                            <span>Beach Paradise Package</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Amazing service and unforgettable experiences! The guides were knowledgeable, warm, and truly
+                        passionate."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">E
+                        </div>
+                        <div>
+                            <strong>Emma Williams</strong>
+                            <span>City Adventures Package</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-btn" id="prevBtn" aria-label="Previous testimonial">❮</button>
+                <div class="testimonial-dots" id="testimonialDots"></div>
+                <button class="testimonial-btn" id="nextBtn" aria-label="Next testimonial">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter">
+        <div class="newsletter-box glass fade-in">
+            <h2>Get Travel <span class="gradient-text">Inspiration</span></h2>
+            <p>Subscribe to our newsletter and receive exclusive deals, travel tips, and destination guides straight to
+                your inbox.</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-header fade-in">
+            <span class="section-tag">Get In Touch</span>
+            <h2>Contact <span class="gradient-text">Us</span></h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info fade-in">
+                <div class="contact-item glass">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <strong>Address</strong>
+                        <p>123 Adventure Lane, Explorer City</p>
+                    </div>
+                </div>
+                <div class="contact-item glass">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <strong>Phone</strong>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="contact-item glass">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <strong>Email</strong>
+                        <p>hello@climbup.travel</p>
+                    </div>
+                </div>
+                <div class="contact-item glass">
+                    <span class="contact-icon">🕐</span>
+                    <div>
+                        <strong>Working Hours</strong>
+                        <p>Mon - Sat: 9AM - 8PM</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form glass fade-in" id="contactForm" onsubmit="submitContact(event)">
+                <input type="text" id="contactName" placeholder="Your Name" required>
+                <input type="email" id="contactEmail" placeholder="Your Email" required>
+                <input type="text" id="contactSubject" placeholder="Subject">
+                <textarea rows="5" id="contactMessage" placeholder="Your Message" required></textarea>
+                <button class="btn btn-primary btn-full" type="submit">
+                    <span>Send Message</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal glass">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2>Book Your <span class="gradient-text" id="modalPackageName">Package</span></h2>
+            <form class="modal-form" onsubmit="submitBooking(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number">
+                <input type="date" id="travelDate" required>
+                <select required>
+                    <option value="">Number of Travelers</option>
+                    <option>1 Person</option>
+                    <option>2 Persons</option>
+                    <option>3-5 Persons</option>
+                    <option>6+ Persons</option>
+                </select>
+                <textarea rows="3" placeholder="Special Requests (optional)"></textarea>
+                <button class="btn btn-primary btn-full" type="submit">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2><span class="nav-icon">&#9968;</span> Climb Up</h2>
+                <p>Adventure starts here. Discover the world with us.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#about">About Us</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h3>Support</h3>
+                <a href="#">FAQ</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cancellation Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Climb Up Travel Agency | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
