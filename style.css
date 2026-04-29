@@ -1042,6 +1042,32 @@ section {
     min-height: 120px;
 }
 
+/* ================= CHATBOT ================= */
+#chatbot {
+    padding: 60px 8%;
+}
+
+.chatbot-container {
+    max-width: 450px;
+    height: 450px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.chatbot-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 20px;
+}
+
 /* ================= MODAL ================= */
 .modal-overlay {
     position: fixed;
