@@ -1042,30 +1042,192 @@ section {
     min-height: 120px;
 }
 
-/* ================= CHATBOT ================= */
-#chatbot {
-    padding: 60px 8%;
+/* ================= CHATBOT FLOATING WIDGET ================= */
+.chatbot-widget {
+    position: fixed;
+    top: 90px;
+    right: 25px;
+    z-index: 1500;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
 }
 
-.chatbot-container {
-    max-width: 450px;
-    height: 450px;
-    margin: 0 auto;
+/* Toggle Button */
+.chatbot-toggle {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 224, 255, 0.25);
+    background: linear-gradient(135deg, rgba(0, 224, 255, 0.15), rgba(123, 97, 255, 0.15));
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 4px 25px rgba(0, 224, 255, 0.2);
+}
+
+.chatbot-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 35px rgba(0, 224, 255, 0.35);
+    border-color: rgba(0, 224, 255, 0.5);
+}
+
+.chatbot-toggle-icon {
+    font-size: 24px;
+    transition: transform 0.3s ease;
+    line-height: 1;
+}
+
+.chatbot-widget.open .chatbot-toggle-icon {
+    transform: rotate(90deg);
+}
+
+/* Pulsing ring animation on toggle button */
+.chatbot-toggle-pulse {
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    right: -4px;
+    bottom: -4px;
+    border-radius: 50%;
+    border: 2px solid rgba(0, 224, 255, 0.3);
+    animation: chatPulse 2.5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes chatPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+    50% {
+        transform: scale(1.15);
+        opacity: 0;
+    }
+}
+
+.chatbot-widget.open .chatbot-toggle-pulse {
+    animation: none;
+    opacity: 0;
+}
+
+/* Chat Panel */
+.chatbot-panel {
+    width: 380px;
+    height: 500px;
     border-radius: 20px;
     overflow: hidden;
-    background: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    background: rgba(15, 20, 35, 0.95);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
     border: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(0, 224, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transform: translateY(-15px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.chatbot-container iframe {
+.chatbot-widget.open .chatbot-panel {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: all;
+}
+
+/* Panel Header */
+.chatbot-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, rgba(0, 224, 255, 0.1), rgba(123, 97, 255, 0.1));
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.chatbot-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.chatbot-panel-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #00e0ff;
+    box-shadow: 0 0 8px rgba(0, 224, 255, 0.6);
+    animation: dotBlink 2s ease-in-out infinite;
+}
+
+@keyframes dotBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+.chatbot-panel-close {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 24px;
+    cursor: pointer;
+    transition: color 0.3s;
+    line-height: 1;
+    padding: 0 4px;
+}
+
+.chatbot-panel-close:hover {
+    color: #ff6b6b;
+}
+
+/* Panel Body (iframe area) */
+.chatbot-panel-body {
+    flex: 1;
+    overflow: hidden;
+}
+
+.chatbot-panel-body iframe {
     display: block;
     width: 100%;
     height: 100%;
     border: none;
-    border-radius: 20px;
+}
+
+/* Responsive adjustments for chatbot widget */
+@media (max-width: 480px) {
+    .chatbot-widget {
+        top: auto;
+        bottom: 20px;
+        right: 15px;
+    }
+
+    .chatbot-panel {
+        width: calc(100vw - 30px);
+        height: 420px;
+        position: fixed;
+        top: 70px;
+        right: 15px;
+    }
+
+    .chatbot-toggle {
+        width: 50px;
+        height: 50px;
+    }
+
+    .chatbot-toggle-icon {
+        font-size: 20px;
+    }
 }
 
 /* ================= MODAL ================= */
